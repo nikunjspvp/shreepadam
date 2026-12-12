@@ -1,2 +1,0 @@
-# shreepadam
-new queen
